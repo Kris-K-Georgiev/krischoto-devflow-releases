@@ -1,6 +1,6 @@
 {
  "v": 2,
- "at": 1796580133960,
+ "at": 1796583968243,
  "invites": [
   {
    "id": "6463e73f8148",
@@ -10,8 +10,17 @@
    "role": "admin",
    "iat": 1796580133877,
    "exp": 2111940133877
+  },
+  {
+   "id": "51896da06459",
+   "k": "d55",
+   "salt": "b7e4e3a3f032475058c18ff85a188bba",
+   "h": "42666ab1cc6010cb2caa62aac3be538a18b9db4462d368899ddc1044e17b8bb1",
+   "role": "member",
+   "iat": 1796583964367,
+   "exp": 1828119964367
   }
  ],
  "revoked": [],
- "sig": "Z3g8MYabbbtauiZJOayRDx0xM25DdFlJPsM0pUULrkZn8PyP9nLnferIM1WsfvBLPapiorUD_hdnDZkJ-KWWBA"
+ "sig": "aPDlHHqJV1KcS6UjXmpED7a9IJmFQjGtlgio5zT7v7CJtAvzb5zqdK4Ocm0oaXpj-H09r9AFg0aDSWg9wbi_DQ"
 }
