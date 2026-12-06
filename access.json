@@ -1,0 +1,17 @@
+{
+ "v": 2,
+ "at": 1796580133960,
+ "invites": [
+  {
+   "id": "6463e73f8148",
+   "k": "2d6",
+   "salt": "97689fc42156eb106378fb6f55e35d0a",
+   "h": "aec17a03ae671bbeff7a30ab6fb1c8e1a0b4bebbe3f9bf1b1af0c672b5fc053f",
+   "role": "admin",
+   "iat": 1796580133877,
+   "exp": 2111940133877
+  }
+ ],
+ "revoked": [],
+ "sig": "Z3g8MYabbbtauiZJOayRDx0xM25DdFlJPsM0pUULrkZn8PyP9nLnferIM1WsfvBLPapiorUD_hdnDZkJ-KWWBA"
+}
