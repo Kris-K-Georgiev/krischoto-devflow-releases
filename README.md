@@ -1,7 +1,9 @@
 <p align="center"><img src="assets/banner.png" alt="KRISCHOTO DevFlow: от идея до работещ продукт с Claude Code и KRISCHO" width="100%"></p>
 
+<p align="center"><b>Български</b> &nbsp;|&nbsp; <a href="README.en.md">English</a></p>
+
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>⬇ Изтегли последната версия</b></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Изтегли последната версия</b></a>
   &nbsp;·&nbsp; <a href="#инсталиране">Инсталиране</a>
   &nbsp;·&nbsp; <a href="#ако-нещо-не-работи">Ако нещо не работи</a>
 </p>
