@@ -1,14 +1,26 @@
-<p align="center"><img src="assets/banner.png" alt="KRISCHOTO DevFlow: от идея до работещ продукт с Claude Code и KRISCHO" width="100%"></p>
-
-<p align="center"><b>Български</b> &nbsp;|&nbsp; <a href="README.en.md">English</a></p>
-
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Изтегли последната версия</b></a>
-  &nbsp;·&nbsp; <a href="#инсталиране">Инсталиране</a>
-  &nbsp;·&nbsp; <a href="#ако-нещо-не-работи">Ако нещо не работи</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="KRISCHOTO DevFlow за Claude Code" width="640">
+  </picture>
 </p>
 
-# KRISCHOTO DevFlow
+<p align="center"><b>От идея до работещ продукт, стъпка по стъпка, с Claude Code и вашия помощник KRISCHO.</b></p>
+
+<p align="center">
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Версия" src="https://img.shields.io/github/v/release/Kris-K-Georgiev/krischoto-devflow-releases?label=версия&color=f26b1d"></a>
+  <img alt="Windows | macOS" src="https://img.shields.io/badge/платформи-Windows%20%7C%20macOS-555">
+  <img alt="Claude Code" src="https://img.shields.io/badge/за-Claude%20Code-555">
+  <img alt="Само с покана" src="https://img.shields.io/badge/достъп-с%20покана-555">
+</p>
+
+<p align="center"><b>Български</b> &nbsp;·&nbsp; <a href="README.en.md">English</a></p>
+
+<p align="center"><a href="#изтегляне">Изтегляне</a> &nbsp;·&nbsp; <a href="#инсталиране">Инсталиране</a> &nbsp;·&nbsp; <a href="#обновления">Обновления</a> &nbsp;·&nbsp; <a href="#ако-нещо-не-работи">Помощ</a> &nbsp;·&nbsp; <a href="#сигурност-и-поверителност">Сигурност</a></p>
+
+<p align="center"><a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Изтегли последната версия</b></a></p>
+
+## За приложението
 
 KRISCHOTO DevFlow е desktop приложение и плъгин за Claude Code. С него проектът минава от идея до работещ продукт по ясни стъпки. Помощникът KRISCHO стои в ъгъла на екрана: казва ви кога е ваш ред, следи курсора с очи и ви води стъпка по стъпка.
 

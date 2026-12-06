@@ -1,14 +1,26 @@
-<p align="center"><img src="assets/banner.png" alt="KRISCHOTO DevFlow: from idea to working product with Claude Code and KRISCHO" width="100%"></p>
-
-<p align="center"><a href="README.md">Български</a> &nbsp;|&nbsp; <b>English</b></p>
-
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Download the latest version</b></a>
-  &nbsp;·&nbsp; <a href="#install">Install</a>
-  &nbsp;·&nbsp; <a href="#if-something-does-not-work">If something does not work</a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="KRISCHOTO DevFlow for Claude Code" width="640">
+  </picture>
 </p>
 
-# KRISCHOTO DevFlow
+<p align="center"><b>From idea to working product, step by step, with Claude Code and your assistant KRISCHO.</b></p>
+
+<p align="center">
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Version" src="https://img.shields.io/github/v/release/Kris-K-Georgiev/krischoto-devflow-releases?label=version&color=f26b1d"></a>
+  <img alt="Windows | macOS" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-555">
+  <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-555">
+  <img alt="Invite only" src="https://img.shields.io/badge/access-invite%20only-555">
+</p>
+
+<p align="center"><a href="README.md">Български</a> &nbsp;·&nbsp; <b>English</b></p>
+
+<p align="center"><a href="#download">Download</a> &nbsp;·&nbsp; <a href="#install">Install</a> &nbsp;·&nbsp; <a href="#updates">Updates</a> &nbsp;·&nbsp; <a href="#if-something-does-not-work">Help</a> &nbsp;·&nbsp; <a href="#security-and-privacy">Security</a></p>
+
+<p align="center"><a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Download the latest version</b></a></p>
+
+## About
 
 KRISCHOTO DevFlow is a desktop app and a plugin for Claude Code. It takes a project from an idea to a working product in clear steps. Your assistant KRISCHO sits in the corner of the screen: it tells you when it is your turn, follows the cursor with its eyes and guides you step by step.
 
