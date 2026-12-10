@@ -16,25 +16,21 @@
   <img alt="Invite only" src="https://img.shields.io/badge/access-invite%20only-555">
 </p>
 
-<p align="center"><a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Download the latest version</b></a></p>
+<p align="center">
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Download" src="https://img.shields.io/badge/%E2%AC%87%20Download%20the%20latest%20version-f26b1d?style=for-the-badge"></a>
+</p>
+
+<p align="center"><sub><a href="#about">About</a> · <a href="#features">Features</a> · <a href="#download">Download</a> · <a href="#install">Install</a> · <a href="#updates">Updates</a> · <a href="#frequently-asked-questions">FAQ</a> · <a href="#security-and-privacy">Security</a></sub></p>
 
 ---
 
-## Contents
+## Get started in three minutes
 
-- [About](#about)
-- [Features](#features)
-- [How a project goes](#how-a-project-goes)
-- [Requirements](#requirements)
-- [Download](#download)
-- [Install](#install)
-- [First start](#first-start)
-- [Updates](#updates)
-- [Your KRISCHO](#your-krischo)
-- [Frequently asked questions](#frequently-asked-questions)
-- [If something does not work](#if-something-does-not-work)
-- [Security and privacy](#security-and-privacy)
-- [Support](#support)
+| 1 | 2 | 3 |
+|:---:|:---:|:---:|
+| **Download**<br><sub>The file for Windows or macOS from the latest version</sub> | **Install**<br><sub>No admin rights on Windows; drag to Applications on macOS</sub> | **Sign in**<br><sub>Invite code and email; KRISCHO guides you from there</sub> |
+
+> **Invite only.** You sign up with an invite code and the email it was issued for. No code? Ask the owner for one.
 
 ## About
 
@@ -42,24 +38,31 @@ KRISCHOTO DevFlow is a desktop app for Windows and macOS that works together wit
 
 Your assistant **KRISCHO** sits in the corner of the screen. It tells you when it is your turn, shows what it is doing and guides you through every step, with no commands to remember.
 
-> **Invite only.** You sign up with an invite code and the email it was issued for. No code? Ask the owner for one.
-
 ## Features
 
+### Guided by KRISCHO
 | | |
 |---|---|
 | **Guided process** | Questionnaire, idea, design, technology, plan, build, checks and release. Every step has a clear result and your approval. |
-| **Studio** | A window in the app with the project board, tasks and decisions. You see how far the project is and what is waiting for you. |
-| **KRISCHO on your screen** | Speech bubbles when it is your turn, animations while it thinks or works, and a click opens Studio. |
-| **Chat with KRISCHO** | Talk to KRISCHO like in a chat, pick the model and effort, bring back past conversations and give it files with @. |
-| **Live design** | Colours, fonts and shapes change in front of you, with a check that the text can be read. |
 | **Questionnaire level** | “Beginner”, “Advanced” or “Pro”: as many questions as you want to answer. |
-| **One-click projects** | Create a project or open a folder and continue in Claude Code or in your editor (VS Code, Cursor and others). |
-| **Automatic setup** | Missing programs are installed for you during the first steps. The DevFlow plugin comes with the app. |
-| **GitHub sign-in** | One sign-in in the app and your commits carry your name. |
-| **Documentation by the rules** | README, guides, architecture, decisions and the changelog are kept up to date with every task. |
+| **Chat with KRISCHO** | Talk like in a chat, pick the model and effort, bring back past conversations and give files with @. |
+| **KRISCHO on your screen** | Speech bubbles when it is your turn, animations while it thinks or works, and a click opens Studio. |
+
+### Studio and design
+| | |
+|---|---|
+| **Studio** | The project board, tasks and decisions: how far the project is and what is waiting for you. |
+| **Live design** | Colours, fonts and shapes change in front of you, with a check that the text can be read. |
 | **Quality checks** | Security, personal data, accessibility, performance and release readiness. |
-| **Two languages** | English and Bulgarian in the app, in Studio and in the first steps. |
+| **Documentation by the rules** | README, guides, architecture, decisions and the changelog are kept up to date with every task. |
+
+### Easy to start
+| | |
+|---|---|
+| **One-click projects** | Create a project or open a folder; continue in Claude Code or in VS Code, Cursor and others. |
+| **Automatic setup** | Missing programs are installed for you during the first steps. The DevFlow plugin comes with the app. |
+| **GitHub sign-in** | One sign-in and your commits carry your name. |
+| **Two languages** | English and Bulgarian. |
 
 ## How a project goes
 
