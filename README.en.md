@@ -42,10 +42,6 @@ The app has three parts that work together:
 
 **What you get at the end.** A working project, a README, architecture and recorded decisions, a changelog and checks for security, accessibility and performance.
 
-<p align="center">
-  <img src="assets/screenshot-board.png" alt="The project board" width="860">
-</p>
-
 ## What is new in version 7.1.1
 
 Collected from the last published version (6.8.0) to today.
@@ -80,10 +76,6 @@ Example: you want to build a website for events.
 5. **Choose the design and technology.** In Studio you change colours, fonts and shapes and see the result at once. KRISCHO offers 2–3 technologies with a time and a risk; you pick one or your own.
 6. **Approve the plan and start building.** You get a list of tasks by version. KRISCHO carries them out one by one in Claude Code, with tests and review, and you follow the board. If you have a question or want a change, write in the chat.
 7. **Check and release.** Before release a checklist for security, accessibility and performance runs. The documentation (README, decisions, changelog) is already done.
-
-<p align="center">
-  <img src="assets/screenshot-idea.png" alt="The idea: KRISCHO proposes, you accept or reject" width="860">
-</p>
 
 **When you do not know what is next.** Look at KRISCHO in the corner: the speech bubble says what is waiting for you. In Studio the “Your turn” card takes you to the right screen. You do not have to go the whole way: you can pick only some of the steps, for example only design or only a check of finished code.
 
