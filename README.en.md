@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <img src="assets/banner-light.png" alt="KRISCHOTO DevFlow for Claude Code" width="560">
+    <img src="assets/banner-light.png" alt="KRISCHOTO DevFlow" width="560">
   </picture>
 </p>
 
@@ -17,38 +17,77 @@
 </p>
 
 <p align="center">
-  <a href="#download"><b>Download</b></a> &nbsp;·&nbsp; <a href="docs/GUIDE.en.md"><b>Guide</b></a> &nbsp;·&nbsp; <a href="docs/GUIDE.en.md#frequently-asked-questions"><b>FAQ</b></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><b>Download</b></a> &nbsp;·&nbsp; <a href="#what-it-is"><b>What it is</b></a> &nbsp;·&nbsp; <a href="#what-is-new-in-version-711"><b>What is new</b></a> &nbsp;·&nbsp; <a href="#how-to-use-it"><b>How to use it</b></a> &nbsp;·&nbsp; <a href="docs/GUIDE.en.md"><b>Guide</b></a>
 </p>
+
+---
+
+## What it is
+
+**KRISCHOTO DevFlow is a desktop app for Windows and macOS that guides work on a software project from idea to finished product.** It works together with [Claude Code](https://code.claude.com): Claude Code writes the code, and DevFlow gives it order, memory and control over the result.
+
+**The problem.** When you hand a whole project to an AI assistant, it is easy to end up with chaos: no clear plan, decisions get lost, nobody checks the result and you do not know how far the work has got.
+
+**The solution.** DevFlow turns the project into a series of short steps: questionnaire, idea, design, technology, plan, build, checks and release. At every step the AI proposes and **you approve** (or ask for changes). Nothing is built until you have said “yes”.
+
+The app has three parts that work together:
+
+| Part | What it is for |
+|---|---|
+| **KRISCHO** | Your assistant. It sits in the corner of the screen, tells you when it is your turn, shows what it is doing and answers in a chat. |
+| **Studio** | A window with the project board: steps, proposals to approve, tasks, live design and checks. |
+| **Projects** | Your working folders. The app keeps the history, decisions and documentation of each project. |
+
+**Who it is for.** People who want to build a website, an app or a game with Claude Code, but with a clear process: founders, designers, small teams and developers who do not want to lose the thread.
+
+**What you get at the end.** A working project, a README, architecture and recorded decisions, a changelog and checks for security, accessibility and performance.
 
 <p align="center">
-  <img src="assets/screenshot-idea.png" alt="The idea: KRISCHO proposes, you accept or reject." width="860">
+  <img src="assets/screenshot-board.png" alt="The project board" width="860">
 </p>
 
-KRISCHOTO DevFlow is a desktop app for Windows and macOS that works together with Claude Code. It turns work on a project into a clear sequence of steps: from the first idea, through design and planning, to a working, documented product. Your assistant **KRISCHO** sits in the corner of the screen, tells you when it is your turn and guides you, with no commands to remember.
+## What is new in version 7.1.1
 
-> **Invite only.** You sign up with an invite code and the email it was issued for. No code? Ask the owner for one.
+Collected from the last published version (6.8.0) to today.
 
-## Features
-
-- **Guided process.** Questionnaire, idea, design, technology, plan, build, checks and release, every step with your approval.
-- **Chat with KRISCHO.** Like a chat: pick the model and effort, bring back past conversations, give files with @.
-- **Studio.** A board with tasks and decisions: see how far the project is and what is waiting for you.
-- **Live design.** Colours, fonts and shapes change in front of you, with a check that the text can be read.
+### New
+- **Chat with KRISCHO.** You write on the right, KRISCHO answers on the left. Pick the model and effort, press “Stop”, bring back past conversations and give files or folders with @. A long conversation can be compacted.
+- **Five stages from idea to product.** Every screen says “Stage X of 5”, what it is for and what comes next.
+- **Project passport.** Before building, KRISCHO puts together a short passport: who the product is for, what is in the first version and what is not.
+- **Market check and technology choice.** You get 2–3 options with a time estimate and dependencies, or pick your own.
+- **Version by version.** Each version is built, checked and approved separately, with a restore point before it.
+- **Games.** A game project has its own step for the rules, the levels and the feel.
+- **Live design.** Colours, fonts, corner radius and spacing change in front of you, with a check that the text can be read and a “Fix” button. “Suggest an improvement” offers 2–3 options; export the tokens for developers.
 - **Questionnaire level.** “Beginner”, “Advanced” or “Pro”: as many questions as you want to answer.
-- **Automatic setup.** Missing programs are installed for you; the DevFlow plugin comes with the app.
-- **Checks and documentation.** Security, personal data, accessibility, performance; the README and changelog are kept up to date with every task.
+- **3D objects when you need them.** Not chosen up front; a “Make the 3D objects” button in “Build”.
+
+### Improved
+- The side menu is cleaner: the “Your turn” card is not repeated on the step it points to, and empty screens show what comes next.
+- Settings and tools are arranged in groups with switches.
+- KRISCHO gets curious when the mouse passes over it, can also be moved by its speech bubble, and there is a “Motion” setting.
+
+### Fixed
+- The Windows taskbar icon now shows correctly instead of a white document.
+
+## How to use it
+
+Example: you want to build a website for events.
+
+1. **Download and install** the app (the table below). You sign in with an invite code and the email it was issued for; no code? Ask the owner. KRISCHO installs the missing programs (Claude Code, Git, Python) and asks how to address you.
+2. **Create a project.** Press “New project” and pick a folder, or open a folder with existing code. KRISCHO asks whether you are starting a new project, working on an existing one or only want a check.
+3. **Fill in a short questionnaire.** What you are making, for whom, on which devices. The questions come one per screen; the “Beginner / Advanced / Pro” level (Settings) decides how many. For existing code KRISCHO fills in what it can.
+4. **Approve the proposals.** KRISCHO prepares the idea, a look at the competition, user journeys and design directions. You go through each proposal part by part and press “Approve” or “Ask for changes”. You always decide.
+5. **Choose the design and technology.** In Studio you change colours, fonts and shapes and see the result at once. KRISCHO offers 2–3 technologies with a time and a risk; you pick one or your own.
+6. **Approve the plan and start building.** You get a list of tasks by version. KRISCHO carries them out one by one in Claude Code, with tests and review, and you follow the board. If you have a question or want a change, write in the chat.
+7. **Check and release.** Before release a checklist for security, accessibility and performance runs. The documentation (README, decisions, changelog) is already done.
 
 <p align="center">
-  <img src="assets/screenshot-board.png" alt="The project board." width="860">
+  <img src="assets/screenshot-idea.png" alt="The idea: KRISCHO proposes, you accept or reject" width="860">
 </p>
 
-## How it works
+**When you do not know what is next.** Look at KRISCHO in the corner: the speech bubble says what is waiting for you. In Studio the “Your turn” card takes you to the right screen. You do not have to go the whole way: you can pick only some of the steps, for example only design or only a check of finished code.
 
-1. **Say what you want:** a new project, existing code or just a check.
-2. **Fill in a short questionnaire.** For existing code KRISCHO fills it in itself.
-3. **KRISCHO proposes, you approve:** idea, design, technology and plan.
-4. **Build by the plan,** task by task, with tests and review.
-5. **Checks and release** with a readiness list and finished documentation.
+Details on first start and all settings are in the [guide](docs/GUIDE.en.md).
 
 ## Download
 
@@ -60,16 +99,15 @@ Download the file for your system from the **[latest release](https://github.com
 | macOS, Apple Silicon (M1 and newer) | `KRISCHOTO-DevFlow-X.Y.Z-mac-arm64.dmg` |
 | macOS, Intel | `KRISCHOTO-DevFlow-X.Y.Z-mac-x64.dmg` |
 
-`X.Y.Z` — the version number. Every file is checked with `SHA256SUMS.txt`; details are in the [Guide](docs/GUIDE.en.md).
+`X.Y.Z` is the version number. Every file is checked with `SHA256SUMS.txt`.
+
+You need: Windows 10/11 (64-bit) or macOS 13+, a subscription that includes Claude Code, and internet.
 
 ## More
 
-- [Guide](docs/GUIDE.en.md): requirements, install, first start, updates, FAQ, security
+- [Guide](docs/GUIDE.en.md): install, first start, updates, FAQ, security
 - [All versions and changes](https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases)
-
-## Support
-
-For questions, problems and new invites, contact the owner who invited you.
+- For questions, problems and new invites, contact the owner who invited you.
 
 ---
 
