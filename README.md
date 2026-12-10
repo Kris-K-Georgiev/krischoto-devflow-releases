@@ -10,7 +10,7 @@
 <p align="center"><b>От идея до работещ продукт, стъпка по стъпка, с Claude Code и вашия помощник KRISCHO.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Последна версия" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-6.7.0-f26b1d"></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Последна версия" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-7.1.1-f26b1d"></a>
   <img alt="Windows, macOS" src="https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B8-Windows%20%7C%20macOS-555">
   <img alt="Claude Code" src="https://img.shields.io/badge/%D0%B7%D0%B0-Claude%20Code-555">
   <img alt="Достъп с покана" src="https://img.shields.io/badge/%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF-%D1%81%20%D0%BF%D0%BE%D0%BA%D0%B0%D0%BD%D0%B0-555">
@@ -51,6 +51,9 @@ KRISCHOTO DevFlow е desktop приложение за Windows и macOS, кое�
 | **Воден процес** | Въпросник, идея, дизайн, технологии, план, изграждане, проверки и пускане. Всяка стъпка има ясен резултат и ваше одобрение. |
 | **Studio** | Прозорец в приложението с таблото на проекта, задачите и решенията. Виждате докъде е стигнал проектът и какво чака вас. |
 | **KRISCHO на екрана** | Балончета, когато е ваш ред, анимации, докато мисли или работи, и клик за Studio. |
+| **Разговор с KRISCHO** | Говорите с KRISCHO като в чат, избирате модел и усилие, връщате минали разговори и му давате файлове с @. |
+| **Дизайн на живо** | Цветове, шрифтове и форми се променят пред очите ви, с проверка дали текстът се чете. |
+| **Ниво на въпросника** | „Начинаещ“, „Напреднал“ или „Про“: колкото въпроси искате да отговаряте. |
 | **Проекти с един клик** | Създавате нов проект или отваряте папка и продължавате в Claude Code или в редактора си (VS Code, Cursor и др.). |
 | **Автоматична настройка** | Липсващите програми се инсталират сами в първите стъпки. Плъгинът DevFlow идва с приложението. |
 | **Вход с GitHub** | Един вход в приложението и commit-ите ви са с вашето име. |

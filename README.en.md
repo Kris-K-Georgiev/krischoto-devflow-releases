@@ -10,7 +10,7 @@
 <p align="center"><b>From idea to working product, step by step, with Claude Code and your assistant KRISCHO.</b></p>
 
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/badge/version-6.7.0-f26b1d"></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/badge/version-7.1.1-f26b1d"></a>
   <img alt="Windows, macOS" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-555">
   <img alt="Claude Code" src="https://img.shields.io/badge/for-Claude%20Code-555">
   <img alt="Invite only" src="https://img.shields.io/badge/access-invite%20only-555">
@@ -51,6 +51,9 @@ Your assistant **KRISCHO** sits in the corner of the screen. It tells you when i
 | **Guided process** | Questionnaire, idea, design, technology, plan, build, checks and release. Every step has a clear result and your approval. |
 | **Studio** | A window in the app with the project board, tasks and decisions. You see how far the project is and what is waiting for you. |
 | **KRISCHO on your screen** | Speech bubbles when it is your turn, animations while it thinks or works, and a click opens Studio. |
+| **Chat with KRISCHO** | Talk to KRISCHO like in a chat, pick the model and effort, bring back past conversations and give it files with @. |
+| **Live design** | Colours, fonts and shapes change in front of you, with a check that the text can be read. |
+| **Questionnaire level** | “Beginner”, “Advanced” or “Pro”: as many questions as you want to answer. |
 | **One-click projects** | Create a project or open a folder and continue in Claude Code or in your editor (VS Code, Cursor and others). |
 | **Automatic setup** | Missing programs are installed for you during the first steps. The DevFlow plugin comes with the app. |
 | **GitHub sign-in** | One sign-in in the app and your commits carry your name. |
