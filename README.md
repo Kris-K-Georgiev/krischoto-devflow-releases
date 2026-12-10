@@ -10,7 +10,7 @@
 <p align="center"><em>От идея до работещ продукт, стъпка по стъпка, с Claude Code и вашия помощник KRISCHO.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-7.1.3-f26b1d?style=flat-square"></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-7.1.4-f26b1d?style=flat-square"></a>
   <img alt="" src="https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D0%B8-Windows%20%7C%20macOS-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/Claude%20Code-ready-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/%D0%B4%D0%BE%D1%81%D1%82%D1%8A%D0%BF-%D1%81%20%D0%BF%D0%BE%D0%BA%D0%B0%D0%BD%D0%B0-555?style=flat-square">
@@ -42,9 +42,13 @@
 
 **Какво получавате накрая.** Работещ проект, README, архитектура и записани решения, списък с промените и проверки за сигурност, достъпност и производителност.
 
-## Какво е новото във версия 7.1.3
+## Какво е новото във версия 7.1.4
 
 Събрано от последната публикувана версия (6.8.0) до днес.
+
+### Поправки в 7.1.4
+- **KRISCHO на екрана** се появява отново и се движи по-разнообразно: повече движения в покой и малко движение при ново съобщение.
+- **Иконата в таскбара на Windows** вече е логото: приложението маха остарели преки пътища в менюто „Старт“, които я подменяха с бял документ.
 
 ### Поправки в 7.1.3
 - **Иконата в таскбара на Windows** вече е логото, а не бял документ. След обновяването откачете стария бутон от таскбара и го закачете наново.
