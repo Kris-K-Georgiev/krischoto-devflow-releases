@@ -10,7 +10,7 @@
 <p align="center"><em>From idea to working product, step by step, with Claude Code and your assistant KRISCHO.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/version-7.1.1-f26b1d?style=flat-square"></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/version-7.1.3-f26b1d?style=flat-square"></a>
   <img alt="" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/Claude%20Code-ready-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/access-invite%20only-555?style=flat-square">
@@ -42,9 +42,13 @@ The app has three parts that work together:
 
 **What you get at the end.** A working project, a README, architecture and recorded decisions, a changelog and checks for security, accessibility and performance.
 
-## What is new in version 7.1.1
+## What is new in version 7.1.3
 
 Collected from the last published version (6.8.0) to today.
+
+### Fixed in 7.1.3
+- **The Windows taskbar icon** is now the logo, not a blank document. After updating, unpin the old taskbar button and pin it again.
+- **KRISCHO on the screen** returns to its place, above other windows, when you hide or minimise the app window.
 
 ### New
 - **Chat with KRISCHO.** You write on the right, KRISCHO answers on the left. Pick the model and effort, press “Stop”, bring back past conversations and give files or folders with @. A long conversation can be compacted.
