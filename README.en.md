@@ -10,7 +10,7 @@
 <p align="center"><em>From idea to working product, step by step, with Claude Code and your assistant KRISCHO.</em></p>
 
 <p align="center">
-  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/version-7.1.4-f26b1d?style=flat-square"></a>
+  <a href="https://github.com/Kris-K-Georgiev/krischoto-devflow-releases/releases/latest"><img alt="" src="https://img.shields.io/badge/version-7.1.5-f26b1d?style=flat-square"></a>
   <img alt="" src="https://img.shields.io/badge/platforms-Windows%20%7C%20macOS-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/Claude%20Code-ready-555?style=flat-square">
   <img alt="" src="https://img.shields.io/badge/access-invite%20only-555?style=flat-square">
